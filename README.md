@@ -123,7 +123,7 @@ Upon approval, Shuffle called the Wazuh Manager API, which executed `quarantine-
 ```
 .
 ├── README.md                                  # Project documentation & portfolio writeup
-├── instructions.md                            # Complete step-by-step Azure deployment guide
+├── INSTRUCTIONS.md                            # Complete step-by-step Azure deployment guide
 └── screenshots/
     ├── architecture-diagram.png
     ├── 01-azure-resources.png
