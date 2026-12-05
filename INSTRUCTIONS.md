@@ -20,12 +20,12 @@ All four VMs reside in the same **Azure Virtual Network (VNet)** so they communi
 
 | VM Name | Role | OS | Recommended Azure Size | Key Ports |
 | :--- | :--- | :--- | :--- | :--- |
-| `vm-wazuh` | Wazuh Manager, Indexer, Dashboard | Ubuntu Server 24.04 LTS | `Standard_D2s_v5` (2 vCPU, 8 GB RAM) | `443` (UI), `1514`/`1515` (Agents), `55000` (API) |
-| `vm-thehive` | TheHive (Docker Compose) | Ubuntu Server 24.04 LTS | `Standard_D2s_v5` (2 vCPU, 8 GB RAM) | `80`/`443` (Nginx), `9000` (Direct) |
-| `vm-shuffle` | Self-Hosted Shuffle (Docker Compose) | Ubuntu Server 24.04 LTS | `Standard_D2s_v5` (2 vCPU, 8 GB RAM) | `3001` (HTTP UI), `3443` (HTTPS UI) |
-| `vm-win11` | Monitored Endpoint (Wazuh Agent + Sysmon) | Windows 11 Pro (23H2/24H2) | `Standard_D2ls_v5` (2 vCPU, 4 GB RAM) | `3389` (RDP from your IP) |
+| `vm-wazuh` | Wazuh Manager, Indexer, Dashboard | Ubuntu Server 24.04 LTS | `Standard_D2s_v6` (2 vCPU, 8 GB RAM) | `443` (UI), `1514`/`1515` (Agents), `55000` (API) |
+| `vm-thehive` | TheHive (Docker Compose) | Ubuntu Server 24.04 LTS | `Standard_D2s_v6` (2 vCPU, 8 GB RAM) | `80`/`443` (Nginx), `9000` (Direct) |
+| `vm-shuffle` | Self-Hosted Shuffle (Docker Compose) | Ubuntu Server 24.04 LTS | `Standard_D2s_v6` (2 vCPU, 8 GB RAM) | `3001` (HTTP UI), `3443` (HTTPS UI) |
+| `vm-win11` | Monitored Endpoint (Wazuh Agent + Sysmon) | Windows 11 Pro (23H2/24H2) | `Standard_D2s_v6` (2 vCPU, 8 GB RAM) | `3389` (RDP from your IP) |
 
-> **Cost Tip:** Enable **Auto-shutdown** under the **Management** tab on every VM (e.g., 19:00 daily) and deallocate VMs when not actively using the lab.
+> **Cost Tip:** Enable **Auto-shutdown** under the **Management** tab on every VM and deallocate VMs when not actively using the lab.
 
 ### Prerequisites
 * An active **Microsoft Azure** subscription ([portal.azure.com](https://portal.azure.com)).
